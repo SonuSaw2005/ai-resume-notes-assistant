@@ -50,9 +50,11 @@ Configure the required AI API key using environment variables. **Never commit AP
 
 ## 🔗 Links
 
-**Live Demo:** `<YOUR_LIVE_URL>`
-**GitHub:** `<YOUR_GITHUB_URL>`
-**Demo Video:** `<YOUR_VIDEO_URL>`
+**Live Demo:** https://ai-resume-notes-assistant.vercel.app/
+
+**GitHub:** https://github.com/SonuSaw2005/ai-resume-notes-assistant
+
+**Demo Video:** https://drive.google.com/file/d/1Y-jQI-kRRKWXaWv8qkLluMby2hNJRjuc/view?usp=drivesdk
 
 ## 🎯 Goal
 
